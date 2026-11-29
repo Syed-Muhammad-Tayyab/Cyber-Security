@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="BreachRadar - Developed by Syed Muhammad Tayyab">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".08"/></pattern>
+<filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity=".45"/></filter></defs>
+<rect width="600" height="320" rx="18" fill="url(#g)"/><rect width="600" height="320" rx="18" fill="url(#p)"/>
+<rect x="1" y="1" width="598" height="318" rx="18" fill="none" stroke="#3B82F6" stroke-opacity=".45" stroke-width="2"/>
+<rect width="600" height="36" rx="18" fill="#000" opacity=".35"/>
+<text x="300" y="24" text-anchor="middle" font-family="Segoe UI,Verdana,sans-serif" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="1.4">🔵 BLUE TEAM · DEVELOPED BY SYED MUHAMMAD TAYYAB</text>
+<g font-family="Consolas,monospace" font-size="15" fill="#3B82F6"><text x="370" y="110" opacity=".9">5BAA6…1E4C9</text><text x="370" y="140" fill="#94A3B8">→ send only "5BAA6"</text><text x="370" y="170" fill="#4ADE80">✔ 0 bytes of password</text>
+<rect x="356" y="88" width="226" height="98" rx="10" fill="none" stroke="#3B82F6" stroke-opacity=".5"/></g>
+<text x="40" y="150" font-size="54" filter="url(#sh)">🔐</text>
+<text x="40" y="208" font-family="Segoe UI,Verdana,sans-serif" font-size="30" font-weight="900" fill="#fff" filter="url(#sh)">BreachRadar</text>
+<text x="40" y="238" font-family="Segoe UI,Verdana,sans-serif" font-size="15" fill="#CBD5E1">Breach check with k-anonymity: password never sent</text>
+<g font-family="Segoe UI,Verdana,sans-serif" font-size="12.5" font-weight="700" fill="#fff"><rect x="40" y="270" width="111" height="28" rx="14" fill="#3B82F6" opacity=".22" stroke="#3B82F6" stroke-opacity=".6"/><text x="95.5" y="289" text-anchor="middle">SHA-1 local</text><rect x="161" y="270" width="104" height="28" rx="14" fill="#3B82F6" opacity=".22" stroke="#3B82F6" stroke-opacity=".6"/><text x="213.0" y="289" text-anchor="middle">HIBP range</text><rect x="275" y="270" width="134" height="28" rx="14" fill="#3B82F6" opacity=".22" stroke="#3B82F6" stroke-opacity=".6"/><text x="342.0" y="289" text-anchor="middle">Zero plaintext</text></g>
+</svg>

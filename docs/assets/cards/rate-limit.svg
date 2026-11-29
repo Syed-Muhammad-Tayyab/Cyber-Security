@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="Rate Limit Bypass - Developed by Syed Muhammad Tayyab">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset="1" stop-color="#7F1D1D"/></linearGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".08"/></pattern>
+<filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity=".45"/></filter></defs>
+<rect width="600" height="320" rx="18" fill="url(#g)"/><rect width="600" height="320" rx="18" fill="url(#p)"/>
+<rect x="1" y="1" width="598" height="318" rx="18" fill="none" stroke="#EF4444" stroke-opacity=".45" stroke-width="2"/>
+<rect width="600" height="36" rx="18" fill="#000" opacity=".35"/>
+<text x="300" y="24" text-anchor="middle" font-family="Segoe UI,Verdana,sans-serif" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="1.4">🔴 RED TEAM · DEVELOPED BY SYED MUHAMMAD TAYYAB</text>
+<g transform="translate(490 170)"><path d="M-80 0 A80 80 0 0 1 80 0" fill="none" stroke="#1E293B" stroke-width="16"/><path d="M-80 0 A80 80 0 0 1 80 0" fill="none" stroke="#EF4444" stroke-width="16" stroke-dasharray="251" stroke-dashoffset="60"/>
+<line x1="0" y1="0" x2="0" y2="-66" stroke="#F8FAFC" stroke-width="4"><animateTransform attributeName="transform" type="rotate" values="-70;70;-70" dur="3s" repeatCount="indefinite"/></line><circle r="7" fill="#F8FAFC"/><text y="34" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#94A3B8">429 → 200</text></g>
+<text x="40" y="150" font-size="54" filter="url(#sh)">🔓</text>
+<text x="40" y="208" font-family="Segoe UI,Verdana,sans-serif" font-size="30" font-weight="900" fill="#fff" filter="url(#sh)">Rate Limit Bypass</text>
+<text x="40" y="238" font-family="Segoe UI,Verdana,sans-serif" font-size="15" fill="#CBD5E1">Brute-force &amp; rate-limit bypass reference</text>
+<g font-family="Segoe UI,Verdana,sans-serif" font-size="12.5" font-weight="700" fill="#fff"><rect x="40" y="270" width="126" height="28" rx="14" fill="#EF4444" opacity=".22" stroke="#EF4444" stroke-opacity=".6"/><text x="103.0" y="289" text-anchor="middle">Burp Intruder</text><rect x="176" y="270" width="58" height="28" rx="14" fill="#EF4444" opacity=".22" stroke="#EF4444" stroke-opacity=".6"/><text x="205.0" y="289" text-anchor="middle">FFUF</text><rect x="244" y="270" width="142" height="28" rx="14" fill="#EF4444" opacity=".22" stroke="#EF4444" stroke-opacity=".6"/><text x="315.0" y="289" text-anchor="middle">HTTP pipelining</text></g>
+</svg>
