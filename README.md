@@ -20,9 +20,9 @@ Everything I build and study on the security side: auditing tools, intrusion det
 
 ## 📑 Table of Contents
 
-- [🧰 Security Tools](#security-tools)
-- [🧪 Labs & Investigations](#labs--investigations)
-- [📒 Cheatsheets & Roadmaps](#cheatsheets--roadmaps)
+- [🧰 Security Tools](#-security-tools)
+- [🧪 Labs & Investigations](#-labs--investigations)
+- [📒 Cheatsheets & Roadmaps](#-cheatsheets--roadmaps)
 - [📂 About This Directory](#-about-this-directory)
 - [🧭 Other Categories](#-other-categories)
 
